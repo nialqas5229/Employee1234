@@ -1,0 +1,8 @@
+EMPLOYEE MANAGEMENT SYSTEM — Export 2026-05-13 08:21
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+Emp ID    Name                    Department        Salary        Contact           Gender    Email                         Address                       
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+1005      Eva Martinez            Finance           72000.0       03041234571       Female    eva.martinez@ems.local        Sector G, Islamabad           
+1009      Iris Chen               Finance           93000.0       03081234575       Female    iris.chen@ems.local           DHA Phase 6, Karachi          
+1013      Mia Thompson            Finance           78000.0       03121234579       Female    mia.thompson@ems.local        Saddar, Rawalpindi            
+----------------------------------------------------------------------------------------------------------------------------------------------------------
